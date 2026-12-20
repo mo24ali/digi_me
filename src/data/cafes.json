@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "demo-cafe",
+    "name": "Juniper & Stone",
+    "tagline": "Good things, in season.",
+    "logo": "J · S",
+    "accentColor": "#71866b",
+    "wifi": { "network": "Juniper Guest", "password": "orchard2026" },
+    "googleReviewUrl": "https://www.google.com/search?q=Juniper+%26+Stone+Brooklyn+reviews",
+    "instagramUrl": "https://instagram.com/",
+    "whatsappNumber": "2125550147",
+    "categories": [
+      { "name": "Coffee & tea", "items": [
+        { "name": "Flat white", "description": "Double espresso, silky steamed milk", "price": 28, "badge": "Popular", "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=75", "ingredients": ["Double espresso", "Steamed whole milk"] },
+        { "name": "Iced matcha latte", "description": "Ceremonial matcha, oat milk, a touch of honey", "price": 38, "badge": "New", "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=75", "ingredients": ["Ceremonial matcha", "Oat milk", "Local honey", "Ice"] },
+        { "name": "Moroccan mint tea", "description": "Fresh nana mint, steeped to order", "price": 22, "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=75", "ingredients": ["Green tea", "Fresh nana mint", "Sugar (optional)"] }
+      ] },
+      { "name": "Breakfast", "items": [
+        { "name": "Garden eggs on toast", "description": "Soft eggs, herbs, whipped labneh, sourdough", "price": 62, "badge": "Popular", "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=75", "ingredients": ["Free-range eggs", "Whipped labneh", "Sourdough", "Seasonal herbs", "Olive oil"] },
+        { "name": "Honey ricotta pancakes", "description": "Seasonal fruit, local honey, toasted almonds", "price": 58, "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=800&q=75", "ingredients": ["Buttermilk pancakes", "House ricotta", "Seasonal fruit", "Local honey", "Toasted almonds"] },
+        { "name": "Avocado & za’atar toast", "description": "Ripe avocado, lemon, za’atar, chilli flakes", "price": 54, "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=75", "ingredients": ["Ripe avocado", "Sourdough", "Lemon", "Za’atar", "Chilli flakes"] }
+      ] },
+      { "name": "Something sweet", "items": [
+        { "name": "Olive oil cake", "description": "Macerated strawberries, crème fraîche", "price": 32, "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=75", "ingredients": ["Extra-virgin olive oil", "Wheat flour", "Eggs", "Strawberries", "Crème fraîche"] },
+        { "name": "Date & tahini cookie", "description": "Brown butter, Medjool dates, sesame", "price": 18, "badge": "House-made", "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=75", "ingredients": ["Brown butter", "Medjool dates", "Wheat flour", "Tahini", "Sesame"] }
+      ] }
+    ]
+  }
+]
